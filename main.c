@@ -34,5 +34,5 @@ int is_prime(int x) {
             return 0;
         }
     }
-    return 1;
+    return 1;    
 }
